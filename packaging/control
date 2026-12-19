@@ -1,0 +1,9 @@
+Package: pixel-ruler
+Version: 1.0.0
+Architecture: all
+Section: utils
+Priority: optional
+Maintainer: Pixel Ruler <root@localhost>
+Depends: python3, python3-gi, python3-cairo, python3-gi-cairo, gir1.2-gtk-3.0
+Description: Measure on-screen distances in desktop pixels
+ Move and resize horizontal and vertical rulers around a transparent area.

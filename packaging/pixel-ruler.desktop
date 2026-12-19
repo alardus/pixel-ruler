@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Pixel Ruler
+Comment=Measure width and height on screen in pixels
+Exec=pixel-ruler
+Icon=pixel-ruler
+Terminal=false
+Categories=Utility;
+Keywords=measure;screen;distance;dimensions;
